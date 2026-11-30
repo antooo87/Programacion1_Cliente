@@ -1,1 +1,21 @@
 @import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-fuego: #f97316;
+  --color-fuego-oscuro: #a8380b;
+  --color-brasa: #fdba74;
+  --color-crema: #fffbf5;
+  --color-tinta: #1c1917;
+  --color-tinta-suave: #57534e;
+  --color-noche: #1c1917;
+  --color-noche-suave: #292524;
+  --color-niebla: #d6d3d1;
+
+  --font-display: "Fredoka", system-ui, sans-serif;
+
+  --spacing-seccion: 5rem;
+
+  --radius-tarjeta: 1.5rem;
+}
