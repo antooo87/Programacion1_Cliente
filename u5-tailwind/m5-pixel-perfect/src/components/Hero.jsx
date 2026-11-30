@@ -7,7 +7,7 @@ export default function Hero() {
       id="inicio"
       className="mx-auto grid max-w-6xl items-center gap-12 px-4 py-seccion md:grid-cols-2 md:px-8"
     >
-      <div className="flex flex-col items-start gap-6">
+      <div className="flex flex-col items-start gap-6 motion-safe:animate-entrada">
         <p className="rounded-full bg-fuego/15 px-4 py-1 text-sm font-semibold text-fuego-oscuro dark:text-brasa">
           Tareas con racha
         </p>
@@ -28,7 +28,9 @@ export default function Hero() {
         </div>
       </div>
 
-      <TarjetaRacha />
+      <div className="motion-safe:animate-entrada motion-safe:[animation-delay:200ms]">
+        <TarjetaRacha />
+      </div>
     </section>
   )
 }
