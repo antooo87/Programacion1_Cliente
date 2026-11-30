@@ -2,6 +2,9 @@ import { useState } from 'react'
 import Cabecera from './components/Cabecera.jsx'
 import Hero from './components/Hero.jsx'
 import Caracteristicas from './components/Caracteristicas.jsx'
+import ComoFunciona from './components/ComoFunciona.jsx'
+import Precios from './components/Precios.jsx'
+import Pie from './components/Pie.jsx'
 
 function prefiereOscuro() {
   return window.matchMedia('(prefers-color-scheme: dark)').matches
@@ -18,7 +21,10 @@ export default function App() {
       <main>
         <Hero />
         <Caracteristicas />
+        <ComoFunciona />
+        <Precios />
       </main>
+      <Pie />
     </div>
   )
 }
