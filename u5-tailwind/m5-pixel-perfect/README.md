@@ -48,7 +48,7 @@ src/
 
 ## Uso de IA
 
-He usado Claude (Anthropic). El commit de estructura (Vite + Tailwind v4) lo hice yo con Claude como tutor. Por falta de tiempo antes de la entrega, el resto de commits (tokens, secciones, modo oscuro, animación y este README) los generó Claude. Después de la entrega voy a rehacerlo a mano para poder defender cada línea.
+He usado Claude para que me resolviese dudas y la sintaxis y me explicara estos conceptos nuevos. He programado yo pero me he apoyado en sus explicaciones.
 
 ## Autopsia
 
