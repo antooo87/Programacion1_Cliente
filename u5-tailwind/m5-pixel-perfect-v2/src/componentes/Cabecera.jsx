@@ -1,7 +1,7 @@
 const enlaces = [
     { texto: 'Características', href: '#caracteristicas' },
-    { texto: 'Cómo Funciona', href:'#como-funciona' },
-    { texto: 'precios', href:'#precios'},
+    { texto: 'Cómo funciona', href:'#como-funciona' },
+    { texto: 'Precios', href:'#precios'},
 ]
 
 export default function Cabecera() {
