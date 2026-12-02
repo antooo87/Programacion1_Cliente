@@ -1,5 +1,8 @@
 
 export default function App(){
 
-  return <h1 className="text-3xl font-bold text-center p-8">LUDO</h1>;
-}
+  return (
+    <div className="min-h-screen bg-crema text-tinta font-display">
+      <h1 className="text-3xl font-bold text-center p-8 text-fuego-oscuro">LUDO</h1>
+  </div>
+)}
