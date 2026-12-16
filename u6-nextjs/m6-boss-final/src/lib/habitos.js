@@ -32,3 +32,23 @@ export function obtenerHabitos() {
 export function obtenerHabitoPorSlug(slug) {
   return habitos.find((habito) => habito.slug === slug);
 }
+
+export function crearSlug(texto) {
+  return texto
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .trim()
+    .replace(/\s+/g, '-');
+}
+
+export function crearHabito(nombre, descripcion) {
+  const habitoNuevo = {
+    slug: crearSlug(nombre),
+    nombre,
+    descripcion,
+    diasCompletados: [],
+  };
+  habitos.push(habitoNuevo);
+  return habitoNuevo;
+}
