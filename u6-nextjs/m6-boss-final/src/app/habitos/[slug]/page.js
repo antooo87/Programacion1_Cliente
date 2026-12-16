@@ -1,4 +1,4 @@
-import { obtenerHabitoPorSlug } from '@/lib/habitos';
+import { calcularRacha, obtenerHabitoPorSlug } from '@/lib/habitos';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 
@@ -18,7 +18,10 @@ export default async function Page({ params }) {
         <h2 className="text-3xl font-bold">{habito.nombre}</h2>
         <p className="mt-2 text-tinta-suave">{habito.descripcion}</p>
         <p className="mt-4 text-lg font-semibold text-fuego">
-          ✅ {habito.diasCompletados.length} días completados
+          🔥 Racha de {calcularRacha(habito.diasCompletados)} días
+        </p>
+        <p className="mt-1 text-sm text-tinta-suave">
+          ✅ {habito.diasCompletados.length} días completados en total
         </p>
         <h3 className="mt-6 font-semibold">Días que lo hiciste</h3>
         <ul className="mt-2 space-y-1 text-sm text-tinta-suave">
