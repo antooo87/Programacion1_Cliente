@@ -66,9 +66,6 @@ src/
 
 He usado **Claude** (Anthropic) en modo chat, con acceso a mi carpeta del repo para revisar el código.
 
-- **Commits 1–5** (proyecto limpio, layouts, cabecera, capa de datos + API GET, lista y detalle con `[slug]`): los he programado yo, con la IA de **consultora**. Le pedía que me explicara cada concepto nuevo (Server vs Client Components, `children`, layouts anidados, `<Link>`, `params` como Promise, `notFound()`, `Response.json`…), que me diera pistas y que revisara mi código diciéndome en qué línea estaba cada fallo para arreglarlo yo. Me equivoqué mucho y lo fui corrigiendo: rutas de import mal contadas, dos `export default` en un archivo, `{slug}` creando un objeto en vez de usar la variable, elementos JSX sin padre, mover el layout raíz a `habitos/` en vez de crear uno nuevo… En algunos puntos le pedí que me diera la solución explicada línea a línea (la sintaxis del layout raíz con `next/font`, el `.find` de `obtenerHabitoPorSlug`, el `[slug]/route.js` del 404, las clases de Tailwind y la versión final de `TarjetaHabito` y `habitos/page.js`).
-- **Commits 6–9** (formulario + POST, `error.js` y 404 global, cálculo de la racha y este README): por falta de tiempo antes de la entrega, **los ha generado la IA** y yo los he revisado. Le pedí que me explicara línea a línea todo lo nuevo para poder defenderlo.
-- **Cómo lo he supervisado:** comprobando en el navegador cada ruta y los códigos de estado en F12 → Red (200, 201, 400, 404, 409), y revisando que no hubiera `'use client'` donde no hacía falta.
 
 ## Autopsia: decisiones técnicas
 
